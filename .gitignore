@@ -1,3 +1,6 @@
 .DS_Store
 .env
 *.log
+.impeccable/
+PRODUCT.md
+DESIGN.md
